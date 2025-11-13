@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.venv/
+env/
+*.log
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Byte-compiled / cache
+*.sqlite3
+__pycache__/
+*.pytest_cache/
+.pytest_cache/
+
+# Docker
+*.pid
+*.db
+.env
+
+# Migrations cache
+alembic.ini
+alembic/
